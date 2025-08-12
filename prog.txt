@@ -1,0 +1,13 @@
+#!/bin/bash
+echo "This is my first program to check greater of 2 numbers"
+echo "Enter first Number"
+read a
+echo "Enter second Number"
+read b
+if [ $a -gt $b ]
+then
+  echo "$a is greater"
+else
+  echo "$b is greater"
+fi
+
